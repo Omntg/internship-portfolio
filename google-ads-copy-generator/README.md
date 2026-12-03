@@ -4,6 +4,27 @@ Bir veya daha fazla açılış sayfasından Türkçe Google Ads başlık ve aç�
 
 Modelin ürettiği metinler, arayüze sunulmadan önce Python kurallarıyla denetlenir. Uygulama geçerli adayları toplar ve istenen sayıya ulaşmak için üretimi tekrarlar.
 
+## Ekran görüntüleri
+
+Uygulama arayüzü, kurgusal bir seramik atölyesi ve önceden hazırlanmış örnek metinlerle gösteriliyor.
+
+**Reklam önizlemesi ve dışa aktarma**
+
+![Seçilen seramik atölyesi reklamının arama sonuçları önizlemesi ve JSON, CSV, TXT dışa aktarma düğmeleri](screenshots/reklam-onizleme.jpg)
+
+<details>
+<summary>Reklam ayarları ve başlık seçimi</summary>
+
+**Reklam ayarları** · Açılış sayfası, ton, hedef kitle ve aday sayıları.
+
+<img src="screenshots/reklam-ayarlari.jpg" alt="Seramik atölyesi örneği için web adresi, ton, hedef kitle ve metin seçenekleri" width="600">
+
+**Başlık seçimi** · Hizmet tanımı için sunulan üç başlık alternatifi.
+
+<img src="screenshots/baslik-secimi.jpg" alt="Hizmet tanımı adımında seçilebilen üç reklam başlığı" width="546">
+
+</details>
+
 ## Örnek çıktı
 
 **Senaryo.** Kurgusal bir seramik atölyesi başlangıç seviyesine uygun dersler sunuyor. Aşağıdaki metinler portföy için hazırlandı ve projenin yerel doğrulayıcısından geçirildi.
