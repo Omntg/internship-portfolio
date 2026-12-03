@@ -6,24 +6,11 @@ Modelin ürettiği metinler, arayüze sunulmadan önce Python kurallarıyla dene
 
 ## Ekran görüntüleri
 
-Ekran görüntülerinde deneme verileri kullanılmıştır.
+Deneme verileriyle çekilen tam sayfa görüntüleri büyütmek için görsele tıklayın.
 
-**Reklam önizlemesi ve dışa aktarma**
-
-![Seçilen reklamın arama sonuçları önizlemesi ve JSON, CSV, TXT dışa aktarma düğmeleri](screenshots/reklam-onizleme.jpg)
-
-<details>
-<summary>Reklam ayarları ve başlık seçimi</summary>
-
-**Reklam ayarları** · Açılış sayfası, ton, hedef kitle ve aday sayıları.
-
-<img src="screenshots/reklam-ayarlari.jpg" alt="Web adresi, ton, hedef kitle ve metin seçenekleri" width="600">
-
-**Başlık seçimi** · Hizmet tanımı için sunulan üç başlık alternatifi.
-
-<img src="screenshots/baslik-secimi.jpg" alt="Hizmet tanımı adımında seçilebilen üç reklam başlığı" width="546">
-
-</details>
+| Reklam ayarları | Başlık seçimi | Önizleme ve dışa aktarma |
+| --- | --- | --- |
+| <a href="screenshots/reklam-ayarlari.jpg"><img src="screenshots/reklam-ayarlari.jpg" alt="Reklam ayarları ve boş önizlemeyi gösteren tam sayfa görüntü" width="240"></a> | <a href="screenshots/baslik-secimi.jpg"><img src="screenshots/baslik-secimi.jpg" alt="Başlık seçimi ve canlı reklam önizlemesini gösteren tam sayfa görüntü" width="240"></a> | <a href="screenshots/reklam-onizleme.jpg"><img src="screenshots/reklam-onizleme.jpg" alt="Tamamlanan reklamı, arama sonuçları önizlemesini ve dışa aktarma seçeneklerini gösteren tam sayfa görüntü" width="240"></a> |
 
 ## Nasıl çalışıyor?
 
