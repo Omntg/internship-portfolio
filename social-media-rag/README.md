@@ -2,10 +2,12 @@
 
 Web sayfalarından derlenen bilgiyi kullanarak sosyal medya gönderileri hazırlayan bir Retrieval-Augmented Generation (RAG) prototipi. Kullanıcı bir konu ve kaynak URL’leri girer, platformu, tonu, hedef kitleyi ve metin uzunluğunu seçer.
 
+Prototipin odağı, seçilen web sayfalarındaki ilgili bilgiyi metin üretiminden önce bulmaktır. Model, aynı kaynak bağlamını taslak oluştururken ve taslağı değerlendirirken kullanır.
+
 ## Nasıl çalışıyor?
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Web sayfaları"] --> B["Metin çıkarma ve bölümleme"]
     B --> C["Embedding ve ChromaDB"]
     D["Kullanıcı brief’i"] --> E["İlgili bölümleri getirme"]

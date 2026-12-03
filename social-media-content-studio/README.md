@@ -1,26 +1,8 @@
 # Çok Modlu Sosyal Medya İçerik Aracı
 
-Bir içerik brief’inden veya yüklenen görselden sosyal medya gönderisi taslağı hazırlayan staj projesi. Gönderi metni, etiket önerileri ve görsel üretimi web arayüzünde bir araya gelir.
+Bir konu veya yüklenen görselden sosyal medya gönderisi taslağı, metin tarifinden ise görsel üreten staj projesi. Web arayüzü içerik ekibine başlık, gönderi metni, etiket ve görsel seçeneklerini tek yerden sunar.
 
-## Kullanım akışları
-
-| Girdi | İşlem | Çıktı |
-| --- | --- | --- |
-| Konu, platform, hedef kitle ve ton | Dil modeli brief’e göre metin üretir. | Başlık, gönderi metni ve etiketler |
-| Görsel tarifi | Tarif zenginleştirilir. SDXL görseli üretir ve isteğe bağlı rafine eder. | Üretilen görsel |
-| Yüklenen görsel | LLaVA görseli betimler. Gemma betimlemeyi gönderi metnine dönüştürür. | Görsel betimlemesi, başlık, metin ve etiketler |
-| Örnek Instagram gönderileri | Komut satırındaki analiz akışı, yazı üslubu ve etiket kullanımını özetler. | Yeni taslağa yön veren üslup özeti |
-
-```mermaid
-flowchart LR
-    A["İçerik brief’i"] --> D["Gemma / Ollama"]
-    B["Yüklenen görsel"] --> C["LLaVA ile betimleme"]
-    C --> D
-    D --> E["Başlık, metin ve etiketler"]
-    F["Görsel tarifi"] --> G["Görsel istemi hazırlama"]
-    G --> H["SDXL ile üretim"]
-    H -->|"İsteğe bağlı"| I["SDXL Refiner"]
-```
+Görselden gönderi akışı iki aşamalı çalışır. LLaVA görseli betimler, Gemma bu betimlemeyi seçilen metin uzunluğuna göre bir gönderi taslağına dönüştürür.
 
 ## Örnek görsel ve gönderi
 
@@ -36,6 +18,26 @@ Aşağıdaki kurgusal gönderi, başlık, metin ve etiketlerin kullanıcıya nas
 | Başlık | Kayalık kıyıda bir sabah |
 | Gönderi metni | Dalgalar kayaların arasından çekilirken kıyıda bambaşka çizgiler beliriyor. Bir dahaki yürüyüşünde aynı manzarayı siyah beyaz kadrajlamayı dene. |
 | Etiketler | #DoğaFotoğrafçılığı · #SiyahBeyazFotoğraf · #KıyıManzarası |
+
+## Kullanım akışları
+
+| Girdi | İşlem | Çıktı |
+| --- | --- | --- |
+| Konu, platform, hedef kitle ve ton | Dil modeli brief’e göre metin üretir. | Başlık, gönderi metni ve etiketler |
+| Görsel tarifi | Tarif zenginleştirilir. SDXL görseli üretir ve isteğe bağlı rafine eder. | Üretilen görsel |
+| Yüklenen görsel | LLaVA görseli betimler. Gemma betimlemeyi gönderi metnine dönüştürür. | Görsel betimlemesi, başlık, metin ve etiketler |
+| Örnek Instagram gönderileri | Komut satırındaki analiz akışı, yazı üslubu ve etiket kullanımını özetler. | Yeni taslağa yön veren üslup özeti |
+
+```mermaid
+flowchart TD
+    A["İçerik brief’i"] --> D["Gemma / Ollama"]
+    B["Yüklenen görsel"] --> C["LLaVA ile betimleme"]
+    C --> D
+    D --> E["Başlık, metin ve etiketler"]
+    F["Görsel tarifi"] --> G["Görsel istemi hazırlama"]
+    G --> H["SDXL ile üretim"]
+    H -->|"İsteğe bağlı"| I["SDXL Refiner"]
+```
 
 ## Teknik yapı
 
