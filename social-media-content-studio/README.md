@@ -4,20 +4,9 @@ Bir konu veya yüklenen görselden sosyal medya gönderisi taslağı, metin tari
 
 Görselden gönderi akışı iki aşamalı çalışır. LLaVA görseli betimler, Gemma bu betimlemeyi seçilen metin uzunluğuna göre bir gönderi taslağına dönüştürür.
 
-## Örnek görsel ve gönderi
+## Üretilen görsel
 
 <img src="generated-coast.png" alt="Yapay zekâyla üretilmiş siyah beyaz kayalık sahil manzarası" width="480">
-
-*Projenin kayıtlı görsel üretim çıktılarından bir örnek.*
-
-Aşağıdaki kurgusal gönderi, başlık, metin ve etiketlerin kullanıcıya nasıl sunulduğunu göstermek için portföyde hazırlandı.
-
-| Alan | Örnek |
-| --- | --- |
-| Brief | Instagram’da doğa fotoğrafçılığına yeni başlayanlara hitap eden, kısa ve samimi bir gönderi |
-| Başlık | Kayalık kıyıda bir sabah |
-| Gönderi metni | Dalgalar kayaların arasından çekilirken kıyıda bambaşka çizgiler beliriyor. Bir dahaki yürüyüşünde aynı manzarayı siyah beyaz kadrajlamayı dene. |
-| Etiketler | #DoğaFotoğrafçılığı · #SiyahBeyazFotoğraf · #KıyıManzarası |
 
 ## Kullanım akışları
 
@@ -26,7 +15,7 @@ Aşağıdaki kurgusal gönderi, başlık, metin ve etiketlerin kullanıcıya nas
 | Konu, platform, hedef kitle ve ton | Dil modeli brief’e göre metin üretir. | Başlık, gönderi metni ve etiketler |
 | Görsel tarifi | Tarif zenginleştirilir. SDXL görseli üretir ve isteğe bağlı rafine eder. | Üretilen görsel |
 | Yüklenen görsel | LLaVA görseli betimler. Gemma betimlemeyi gönderi metnine dönüştürür. | Görsel betimlemesi, başlık, metin ve etiketler |
-| Örnek Instagram gönderileri | Komut satırındaki analiz akışı, yazı üslubu ve etiket kullanımını özetler. | Yeni taslağa yön veren üslup özeti |
+| Referans Instagram gönderileri | Komut satırındaki analiz akışı, yazı üslubu ve etiket kullanımını özetler. | Yeni taslağa yön veren üslup özeti |
 
 ```mermaid
 flowchart TD

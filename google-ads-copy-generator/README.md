@@ -6,38 +6,24 @@ Modelin ürettiği metinler, arayüze sunulmadan önce Python kurallarıyla dene
 
 ## Ekran görüntüleri
 
-Uygulama arayüzü, kurgusal bir seramik atölyesi ve önceden hazırlanmış örnek metinlerle gösteriliyor.
+Ekran görüntülerinde deneme verileri kullanılmıştır.
 
 **Reklam önizlemesi ve dışa aktarma**
 
-![Seçilen seramik atölyesi reklamının arama sonuçları önizlemesi ve JSON, CSV, TXT dışa aktarma düğmeleri](screenshots/reklam-onizleme.jpg)
+![Seçilen reklamın arama sonuçları önizlemesi ve JSON, CSV, TXT dışa aktarma düğmeleri](screenshots/reklam-onizleme.jpg)
 
 <details>
 <summary>Reklam ayarları ve başlık seçimi</summary>
 
 **Reklam ayarları** · Açılış sayfası, ton, hedef kitle ve aday sayıları.
 
-<img src="screenshots/reklam-ayarlari.jpg" alt="Seramik atölyesi örneği için web adresi, ton, hedef kitle ve metin seçenekleri" width="600">
+<img src="screenshots/reklam-ayarlari.jpg" alt="Web adresi, ton, hedef kitle ve metin seçenekleri" width="600">
 
 **Başlık seçimi** · Hizmet tanımı için sunulan üç başlık alternatifi.
 
 <img src="screenshots/baslik-secimi.jpg" alt="Hizmet tanımı adımında seçilebilen üç reklam başlığı" width="546">
 
 </details>
-
-## Örnek çıktı
-
-**Senaryo.** Kurgusal bir seramik atölyesi başlangıç seviyesine uygun dersler sunuyor. Aşağıdaki metinler portföy için hazırlandı ve projenin yerel doğrulayıcısından geçirildi.
-
-| Alan | Reklam metni | Karakter |
-| --- | --- | ---: |
-| Hizmet başlığı | Seramik Atölyesi Dersleri | 25 |
-| Avantaj başlığı | Küçük Gruplarla Öğrenin | 23 |
-| Eylem çağrısı başlığı | Ders Takvimini İnceleyin | 24 |
-| Açıklama | Başlangıç seviyesine uygun seramik derslerinde kendi parçanızı şekillendirin. | 77 |
-| CTA içeren açıklama | Küçük gruplarla seramik yapımını öğrenin. Size uygun bir ders seçmek için takvime bakın. | 88 |
-
-**Doğrulama örneği.** Projenin yerel doğrulayıcısı 25 karakterlik “Seramik Atölyesi Dersleri” başlığını kabul etti. 35 karakterlik “Başlangıç Seviyesi Seramik Atölyesi” başlığını 30 karakter üst sınırını aştığı için reddetti.
 
 ## Nasıl çalışıyor?
 

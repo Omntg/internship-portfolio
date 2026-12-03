@@ -12,7 +12,7 @@ Stajım sırasında dijital pazarlama ve web içerik ekipleri için geliştirdi�
 | [SEO Blog İçeriği Prototipleri](seo-content-workbench/README.md) | Bir editör brief’ini yapılandırılmış yazım talimatına dönüştürür ve yerel modelle makale taslağı üretmeyi dener. | Python, FastAPI, Pydantic, Ollama |
 | [Web İçeriği Otomasyonları](web-automation-tools/README.md) | Toplu WebP dönüşümü, eksik alternatif metinler, e-posta bağlantıları ve görsel toplama için küçük araçlar. | Python, Pillow, Selenium, JavaScript |
 
-Bu portföy çalışma akışlarını ve örnek çıktıları belgeler. Projelerin kaynak kodu ve şirket içi verileri kapalıdır.
+Bu portföy projelerin teknik yapısını ve çalışma akışlarını belgeler. Projelerin kaynak kodu ve şirket içi verileri kapalıdır.
 
 ## English overview
 
