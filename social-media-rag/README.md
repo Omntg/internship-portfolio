@@ -21,6 +21,10 @@ flowchart TD
 - **Bilgi getirme.** İlgili metin parçaları sorguya göre seçilir. Birden fazla URL olduğunda sonuçların kaynaklar arasında dengelenmesi hedeflenir.
 - **Taslak ve revizyon.** Dil modeli önce taslağı yazar, sonra sorunları ve düzeltme önerilerini çıkarır. Son aşama, bu önerileri ve bulunan bağlamı kullanarak gönderiyi revize eder.
 
+## İndeks ve taslak ne zaman oluşturulur?
+
+URL’ler işlendiğinde temizlenen sayfa içerikleri kaynak bilgileriyle birlikte ChromaDB’ye yazılır. Kullanıcı bir gönderi brief’i verdiğinde ilgili parçalar aranır. Aynı istek içinde taslak, değerlendirme ve revizyon aşamaları çalışır. Çıktı, revize edilmiş gönderi metni ve iyileştirme bulgularıdır.
+
 **Teknolojiler** · Python, ChromaDB, Sentence Transformers, LangChain, Ollama, Playwright
 
 [Portföye dön](../README.md)

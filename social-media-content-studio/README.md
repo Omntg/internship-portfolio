@@ -28,6 +28,8 @@ flowchart TD
     H -->|"İsteğe bağlı"| I["SDXL Refiner"]
 ```
 
+Her üretim, kullanıcının arayüzde seçtiği işleme göre ayrı çalışır. Brief gönderildiğinde yapılandırılmış başlık, metin ve etiketler döner. Görsel yüklendiğinde önce betimleme, sonra gönderi taslağı üretilir. Görsel üretimi ve isteğe bağlı iyileştirme kendi adımlarında çalışır.
+
 ## Teknik yapı
 
 - **FastAPI ve JavaScript** metin üretimi, görsel üretimi, görsel yükleme ve iyileştirme akışlarını arayüze bağlar.

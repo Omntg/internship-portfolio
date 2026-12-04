@@ -29,6 +29,10 @@ flowchart LR
 3. **Doğrulama ve yeniden deneme.** Python kuralları başlıkları 15–30, açıklamaları 70–90 karakter aralığında denetler. Büyük harf kullanımı, tekrar, özel karakterler ve bazı yanıltıcı vaatler de kontrol edilir. Uygulama, geçerli adayları biriktirir ve eksik seçenekler için yeni üretim dener.
 4. **İnsan onayı.** Kullanıcı başlık ve açıklama alternatiflerini görür, seçtiklerini reklam önizlemesinde inceler ve dışa aktarır. Açıklamalar için eylem çağrısı (CTA) seçenekleri de sunulur.
 
+## Girdi ve çıktı
+
+Kullanıcı açılış sayfası adresini ve istediği taslak sayısını girip üretimi başlatır. Arka uç içeriği çıkarır, reklam adaylarını oluşturur ve geçerli adayların sayısı yetersizse üretimi tekrarlar. Kullanıcı seçim yaptığında önizleme güncellenir. Dışa aktarma yalnız seçilen metinleri içerir.
+
 ## Teknik yapı
 
 | Katman | Teknoloji ve görevi |

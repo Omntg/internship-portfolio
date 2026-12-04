@@ -11,4 +11,8 @@ Staj sırasında görsel optimizasyonu, erişilebilirlik ve web içeriği incele
 
 Dosya adından türetilen alternatif metin, görselin sayfadaki amacına göre editör tarafından gözden geçirilir.
 
+## Araçlar ne zaman çalışır?
+
+WebP dönüştürme ve görsel toplama betikleri, incelenecek sayfalar için elle başlatılır. Alternatif metin ve e-posta bağlantısı yardımcıları tarayıcıda sayfa yüklenirken çalışır. Dinamik olarak eklenen öğeleri de gözlemleyerek sayfa güncellemelerinden sonra ilgili işlemi tekrarlar.
+
 [Portföye dön](../README.md)

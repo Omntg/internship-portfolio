@@ -14,6 +14,12 @@ Stajım sırasında dijital pazarlama ve web içerik ekipleri için geliştirdi�
 
 Bu portföy projelerin teknik yapısını ve çalışma akışlarını belgeler. Projelerin kaynak kodu ve şirket içi verileri kapalıdır.
 
+## Araçlar iş akışının neresinde kullanılır?
+
+- **Kampanya hazırlarken** reklam aracı, mevcut açılış sayfasını okuyup karakter ve biçim kurallarıyla denetlenen metin alternatifleri sunar. Kullanıcı seçtiği metinleri dışa aktarır.
+- **Sosyal içerik hazırlarken** çok modlu araç brief ve görselle çalışır. Kaynak metne dayanmak gerektiğinde RAG prototipi ilgili sayfa bölümlerini getirip gönderi taslağına bağlam sağlar.
+- **Blog ve web içeriğini işlerken** SEO prototipleri yazım brief’ini hazırlar. Web otomasyonları ise görselleri dönüştürür, eksik alternatif metinleri işaretler ve diğer tekrarlı görevleri yürütür.
+
 ## English overview
 
 Internship projects in applied AI and web automation. The two featured case studies cover a [rule-validated ad copy pipeline](google-ads-copy-generator/README.md#english-summary) and a [multimodal social content tool](social-media-content-studio/README.md#english-summary).
