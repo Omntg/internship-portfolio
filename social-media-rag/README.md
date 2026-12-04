@@ -1,30 +1,27 @@
-# RAG Tabanlı Sosyal Medya İçerik Prototipi
+# Kaynaklı Sosyal Medya İçeriği · RAG Prototipi
 
-Web sayfalarından derlenen bilgiyi kullanarak sosyal medya gönderileri hazırlayan bir Retrieval-Augmented Generation (RAG) prototipi. Kullanıcı bir konu ve kaynak URL’leri girer, platformu, tonu, hedef kitleyi ve metin uzunluğunu seçer.
+Bir gönderinin ürün, hizmet veya etkinlikle ilgili belirli bilgilere dayanması gerektiğinde içerik ekibi önce ilgili sayfaları okur ve kullanılacak ayrıntıları seçer. Bu prototipte kullanıcı bir konu ve kaynak adresleri verir. Sistem sayfalardan konuyla ilgili parçaları bulur, taslağı bu bilgilerle yazar ve revize eder.
 
-Prototipin odağı, seçilen web sayfalarındaki ilgili bilgiyi metin üretiminden önce bulmaktır. Model, aynı kaynak bağlamını taslak oluştururken ve taslağı değerlendirirken kullanır.
+## Kullanıcıdan alınan bilgiler
 
-## Nasıl çalışıyor?
+Gönderinin konusu ve kaynak URL’leri. Kullanıcı ayrıca platformu, hedef kitleyi, tonu ve metin uzunluğunu belirler. Çıktı, revize edilmiş gönderi metni, etiketler ve taslakta iyileştirilen noktaların dökümüdür.
+
+## Kaynak bilgisi taslağa nasıl giriyor?
 
 ```mermaid
-flowchart TD
-    A["Web sayfaları"] --> B["Metin çıkarma ve bölümleme"]
-    B --> C["Embedding ve ChromaDB"]
-    D["Kullanıcı brief’i"] --> E["İlgili bölümleri getirme"]
+flowchart LR
+    A["Kaynak sayfalar"] --> B["Metin parçaları"]
+    B --> C[("ChromaDB")]
+    D["Konu ve yayın tercihleri"] --> E["İlgili parçaları getir"]
     C --> E
-    E --> F["Taslak üretimi"]
-    F --> G["Modelle değerlendirme"]
-    G --> H["Revizyon ve son taslak"]
+    E --> F["Taslak"]
+    F --> G["Değerlendirme ve revizyon"]
 ```
 
-- **İndeksleme.** Web sayfaları temizlenir ve bölümlere ayrılır. Sentence Transformers ile elde edilen vektörler, kaynak bilgileriyle birlikte ChromaDB’de saklanır.
-- **Bilgi getirme.** İlgili metin parçaları sorguya göre seçilir. Birden fazla URL olduğunda sonuçların kaynaklar arasında dengelenmesi hedeflenir.
-- **Taslak ve revizyon.** Dil modeli önce taslağı yazar, sonra sorunları ve düzeltme önerilerini çıkarır. Son aşama, bu önerileri ve bulunan bağlamı kullanarak gönderiyi revize eder.
+1. **İndeksleme.** Sayfa metni çıkarılır, temizlenir ve bölümlere ayrılır. Sentence Transformers ile hesaplanan vektörler kaynak bilgileriyle birlikte ChromaDB’ye yazılır.
+2. **Bilgi getirme.** Gönderi konusu arama sorgusuna dönüşür. Birden fazla URL verildiğinde arama, ilgili parçaları kaynaklar arasında dengelemeye çalışır.
+3. **Yazım ve kontrol.** Dil modeli getirilen parçalarla taslağı yazar. Ayrı bir model çağrısı taslağı aynı bağlama göre değerlendirir. Son çağrı, tespit edilen sorunları ve kaynak metni kullanarak taslağı revize eder.
 
-## İndeks ve taslak ne zaman oluşturulur?
-
-URL’ler işlendiğinde temizlenen sayfa içerikleri kaynak bilgileriyle birlikte ChromaDB’ye yazılır. Kullanıcı bir gönderi brief’i verdiğinde ilgili parçalar aranır. Aynı istek içinde taslak, değerlendirme ve revizyon aşamaları çalışır. Çıktı, revize edilmiş gönderi metni ve iyileştirme bulgularıdır.
-
-**Teknolojiler** · Python, ChromaDB, Sentence Transformers, LangChain, Ollama, Playwright
+**Teknolojiler** · Python, Playwright, Sentence Transformers, ChromaDB, LangChain ve Ollama.
 
 [Portföye dön](../README.md)

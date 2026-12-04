@@ -1,18 +1,12 @@
 # Web İçeriği Otomasyonları
 
-Staj sırasında görsel optimizasyonu, erişilebilirlik ve web içeriği inceleme işleri için hazırlanan küçük araçlar.
+Web sayfalarında tekrarlanan görsel ve içerik işlerini otomatikleştirmek için geliştirdiğim küçük araçlar. Bazıları tek seferlik toplu işler için komut satırından çalışır. Bazıları sayfa yüklendiğinde veya sayfaya yeni öğe eklendiğinde çalışır.
 
-| Araç | İş akışı | Çıktı |
-| --- | --- | --- |
-| Toplu WebP dönüştürücü | Sayfadaki görselleri bulur, WebP olmayanları Pillow ile dönüştürür. Selenium sürümü tarayıcıda yüklenen görselleri de inceler. | WebP dosyaları ve boyut karşılaştırmasını içeren CSV raporu |
-| Alternatif metin yardımcısı | `alt` niteliği eklenmemiş görsellerde dosya adından bir başlangıç metni türetir. Sayfaya sonradan eklenen görselleri de işler. | Dosya adından türetilen alternatif metin |
-| E-posta bağlantısı maskeleme | JavaScript ile e-posta bağlantılarının sayfadaki gösterimini düzenler ve tıklanabilirliği korur. | Statik ve dinamik sayfa içeriğinde çalışan e-posta bağlantıları |
-| Instagram görsel toplama denemesi | Selenium tabanlı prototip, gönderi görsellerini incelemek üzere yerel olarak kaydeder. | Yerel görsel koleksiyonu |
-
-Dosya adından türetilen alternatif metin, görselin sayfadaki amacına göre editör tarafından gözden geçirilir.
-
-## Araçlar ne zaman çalışır?
-
-WebP dönüştürme ve görsel toplama betikleri, incelenecek sayfalar için elle başlatılır. Alternatif metin ve e-posta bağlantısı yardımcıları tarayıcıda sayfa yüklenirken çalışır. Dinamik olarak eklenen öğeleri de gözlemleyerek sayfa güncellemelerinden sonra ilgili işlemi tekrarlar.
+| Araç | Çözdüğü iş | Nasıl çalışır ve ne üretir? |
+| :--- | :--- | :--- |
+| **Toplu WebP dönüştürücü** | Bir sayfadaki görselleri tek tek indirip dönüştürme işini otomatikleştirir. | Python ve Pillow ile WebP dosyaları oluşturur. Önceki ve sonraki dosya boyutlarını CSV’ye yazar. Selenium sürümü tarayıcıda yüklenen görselleri de inceler. |
+| **Alternatif metin yardımcısı** | `alt` alanı tamamen eksik olan görseller için bir başlangıç metni sağlar. | JavaScript dosya adından metin türetir ve sayfaya sonradan eklenen görselleri gözlemler. Editör, önerilen metni görselin sayfadaki amacına göre gözden geçirir. |
+| **E-posta bağlantısı maskeleme** | İletişim adresinin sayfada nasıl görüntülendiğini düzenler. | JavaScript ile mevcut ve sonradan eklenen e-posta bağlantılarını işler. Bağlantılar tıklanabilir kalır. |
+| **Instagram görsel toplama denemesi** | Gönderi görsellerini daha sonra incelemek için yerelde bir araya getirir. | Selenium ile sayfada karşılaşılan gönderi görsellerini yerel klasöre kaydeder. |
 
 [Portföye dön](../README.md)

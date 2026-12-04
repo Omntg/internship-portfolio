@@ -1,44 +1,37 @@
 # Çok Modlu Sosyal Medya İçerik Aracı
 
-Bir konu veya yüklenen görselden sosyal medya gönderisi taslağı, metin tarifinden ise görsel üreten staj projesi. Web arayüzü içerik ekibine başlık, gönderi metni, etiket ve görsel seçeneklerini tek yerden sunar.
+Sosyal medya içeriği hazırlarken bazen elde bir konu, bazen de kullanılacak bir görsel olur. Bu projede her iki başlangıç noktası için ayrı iş akışı geliştirdim. Araç ayrıca metinle tarif edilen bir sahneden gönderide kullanılabilecek görsel üretir.
 
-Görselden gönderi akışı iki aşamalı çalışır. LLaVA görseli betimler, Gemma bu betimlemeyi seçilen metin uzunluğuna göre bir gönderi taslağına dönüştürür.
+## Kullanıcı ne yapabilir?
 
-## Üretilen görsel
+| Başlangıç noktası | Uygulama ne yapar? | Sonuç |
+| :--- | :--- | :--- |
+| Konu, platform, hedef kitle ve ton | Gemma brief’i işler ve metni seçilen kitle ile tona göre yazar. | Başlık, gönderi metni ve etiketler |
+| Yüklenen görsel | LLaVA görseli betimler. Gemma betimlemeyi seçilen uzunlukta bir gönderiye dönüştürür. | Görsel betimlemesi ve gönderi taslağı |
+| Üretilecek görselin tarifi | Sistem tarifi görsel modele uygun bir isteme dönüştürür. SDXL görüntüyü üretir, kullanıcı isterse iyileştirme adımı uygulanır. | Üretilen görsel |
 
-<img src="generated-coast.png" alt="Yapay zekâyla üretilmiş siyah beyaz kayalık sahil manzarası" width="480">
+## Uygulamanın ürettiği görsel
 
-## Kullanım akışları
-
-| Girdi | İşlem | Çıktı |
-| --- | --- | --- |
-| Konu, platform, hedef kitle ve ton | Dil modeli brief’e göre metin üretir. | Başlık, gönderi metni ve etiketler |
-| Görsel tarifi | Tarif zenginleştirilir. SDXL görseli üretir ve isteğe bağlı rafine eder. | Üretilen görsel |
-| Yüklenen görsel | LLaVA görseli betimler. Gemma betimlemeyi gönderi metnine dönüştürür. | Görsel betimlemesi, başlık, metin ve etiketler |
-| Referans Instagram gönderileri | Komut satırındaki analiz akışı, yazı üslubu ve etiket kullanımını özetler. | Yeni taslağa yön veren üslup özeti |
-
-```mermaid
-flowchart TD
-    A["İçerik brief’i"] --> D["Gemma / Ollama"]
-    B["Yüklenen görsel"] --> C["LLaVA ile betimleme"]
-    C --> D
-    D --> E["Başlık, metin ve etiketler"]
-    F["Görsel tarifi"] --> G["Görsel istemi hazırlama"]
-    G --> H["SDXL ile üretim"]
-    H -->|"İsteğe bağlı"| I["SDXL Refiner"]
-```
-
-Her üretim, kullanıcının arayüzde seçtiği işleme göre ayrı çalışır. Brief gönderildiğinde yapılandırılmış başlık, metin ve etiketler döner. Görsel yüklendiğinde önce betimleme, sonra gönderi taslağı üretilir. Görsel üretimi ve isteğe bağlı iyileştirme kendi adımlarında çalışır.
+<img src="generated-coast.png" alt="Uygulamanın ürettiği siyah beyaz kayalık sahil manzarası" width="480">
 
 ## Teknik yapı
 
-- **FastAPI ve JavaScript** metin üretimi, görsel üretimi, görsel yükleme ve iyileştirme akışlarını arayüze bağlar.
-- **Ollama, Gemma ve LLaVA** metin üretimi ve yüklenen görselin betimlenmesini yürütür.
-- **Hugging Face Inference ve Diffusers** SDXL ile görsel üretimi ve isteğe bağlı iyileştirme için kullanılır.
-- **Python ile çıktı ayrıştırma ve değerlendirme** model yanıtını başlık, gönderi metni ve etiketlere ayırır. Komut satırı akışı metin uzunluğu ve giriş cümlesi gibi ölçütleri değerlendirir.
+```mermaid
+flowchart LR
+    A["İçerik brief’i"] --> D["Gemma"]
+    B["Yüklenen görsel"] --> C["LLaVA · betimleme"] --> D
+    D --> E["Gönderi metni ve etiketler"]
+    F["Görsel tarifi"] --> G["Görsel istemi"] --> H["SDXL · görsel üretimi"]
+```
+
+**Uygulama.** JavaScript arayüzü, kullanıcının seçtiği işlemi ilgili FastAPI uç noktasına gönderir. Metin yanıtları başlık, içerik ve etiket alanlarına ayrılarak ekrana taşınır.
+
+**Model katmanı.** Gemma ve LLaVA, Ollama üzerinden çalışır. Görsel üretiminde Hugging Face Inference, isteğe bağlı SDXL iyileştirmesinde Diffusers kullanılır.
+
+**Üslup analizi.** Ayrı komut satırı akışı, referans Instagram gönderilerindeki yazı üslubunu ve etiket kullanımını özetleyerek taslağa girdi sağlar.
 
 ## English summary
 
-Built a multimodal content tool with three flows: brief to social copy, prompt to image, and uploaded image to post. FastAPI connects a web interface to Gemma and LLaVA on Ollama and to an SDXL generation and refinement pipeline.
+A content tool with three workflows: drafting posts from a brief, turning an uploaded image into a post, and generating an image from a text description. It uses FastAPI, Gemma and LLaVA on Ollama, and SDXL for image generation.
 
 [Portföye dön](../README.md)

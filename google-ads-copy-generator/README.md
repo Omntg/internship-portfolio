@@ -1,51 +1,41 @@
 # Google Ads Reklam Metni Üreticisi
 
-Bir veya daha fazla açılış sayfasından Türkçe Google Ads başlık ve açıklama taslakları üreten staj projesi. Web arayüzünde alternatifler karşılaştırılır, seçilen reklam önizlenir ve CSV olarak indirilir.
+Bir reklam metni hazırlarken önce açılış sayfasını okuyup hizmeti, müşteriye sağladığı faydayı ve istenen eylemi ayırmak gerekir. Bu staj projesi, o hazırlığı bir web arayüzüne taşıyor. Kullanıcı bir veya daha fazla sayfa adresi giriyor, Türkçe başlık ve açıklama seçeneklerini inceliyor ve kendi reklam taslağını oluşturuyor.
 
-Modelin ürettiği metinler, arayüze sunulmadan önce Python kurallarıyla denetlenir. Uygulama geçerli adayları toplar ve istenen sayıya ulaşmak için üretimi tekrarlar.
+## Kullanım akışı
+
+1. **Reklamı tanımla.** Sayfa adresini ve kaç seçenek istediğini gir. Gerektiğinde hedef kitleyi ve yazım tonunu belirt.
+2. **Metinleri seç.** Hizmet tanımı, avantaj ve eylem çağrısı için ayrı başlık seçeneklerini incele. Kullanmak istediğin açıklamaları seç.
+3. **Önizle ve indir.** Seçilen metinleri arama sonucu görünümünde birlikte kontrol et. Taslağı CSV, JSON veya TXT olarak dışa aktar.
 
 ## Ekran görüntüleri
 
-Deneme verileriyle çekilen tam sayfa görüntüleri büyütmek için görsele tıklayın.
+Uygulama ekranları deneme verileriyle çekildi. Görseller tam boy açılabilir.
 
 | Reklam ayarları | Başlık seçimi | Önizleme ve dışa aktarma |
 | --- | --- | --- |
-| <a href="screenshots/reklam-ayarlari.jpg"><img src="screenshots/reklam-ayarlari.jpg" alt="Reklam ayarları ve boş önizlemeyi gösteren tam sayfa görüntü" width="240"></a> | <a href="screenshots/baslik-secimi.jpg"><img src="screenshots/baslik-secimi.jpg" alt="Başlık seçimi ve canlı reklam önizlemesini gösteren tam sayfa görüntü" width="240"></a> | <a href="screenshots/reklam-onizleme.jpg"><img src="screenshots/reklam-onizleme.jpg" alt="Tamamlanan reklamı, arama sonuçları önizlemesini ve dışa aktarma seçeneklerini gösteren tam sayfa görüntü" width="240"></a> |
-
-## Nasıl çalışıyor?
-
-```mermaid
-flowchart LR
-    A["Web sayfası URL’leri"] --> B["İçerik çıkarma ve temizleme"]
-    B --> C["Hizmet ve fayda özeti"]
-    C --> D["Başlık ve açıklama adayları"]
-    D --> E{"Kural denetimi"}
-    E -->|"Daha fazla aday gerekli"| D
-    E -->|"Geçerli seçenekler"| F["Önizleme, seçim ve CSV"]
-```
-
-1. **İçeriği çıkarma.** Sayfa metni Playwright ve BeautifulSoup ile alınır. Tekrarlar ve menü ya da altbilgi gibi reklamla ilgisiz bölümler ayıklanır.
-2. **Özetleme ve üretim.** Ollama üzerinden çalışan dil modeli, temiz metinden hizmet ve fayda özetini çıkarır. LangChain ile hazırlanan istemler hizmet, avantaj ve eylem çağrısı başlıkları ile açıklamalar üretir.
-3. **Doğrulama ve yeniden deneme.** Python kuralları başlıkları 15–30, açıklamaları 70–90 karakter aralığında denetler. Büyük harf kullanımı, tekrar, özel karakterler ve bazı yanıltıcı vaatler de kontrol edilir. Uygulama, geçerli adayları biriktirir ve eksik seçenekler için yeni üretim dener.
-4. **İnsan onayı.** Kullanıcı başlık ve açıklama alternatiflerini görür, seçtiklerini reklam önizlemesinde inceler ve dışa aktarır. Açıklamalar için eylem çağrısı (CTA) seçenekleri de sunulur.
-
-## Girdi ve çıktı
-
-Kullanıcı açılış sayfası adresini ve istediği taslak sayısını girip üretimi başlatır. Arka uç içeriği çıkarır, reklam adaylarını oluşturur ve geçerli adayların sayısı yetersizse üretimi tekrarlar. Kullanıcı seçim yaptığında önizleme güncellenir. Dışa aktarma yalnız seçilen metinleri içerir.
+| <a href="screenshots/reklam-ayarlari.jpg"><img src="screenshots/reklam-ayarlari.jpg" alt="Adres, ton, hedef kitle ve seçenek sayısı için reklam ayarları" width="240"></a> | <a href="screenshots/baslik-secimi.jpg"><img src="screenshots/baslik-secimi.jpg" alt="Üretilen başlıkların karşılaştırıldığı seçim ekranı" width="240"></a> | <a href="screenshots/reklam-onizleme.jpg"><img src="screenshots/reklam-onizleme.jpg" alt="Tamamlanan reklam, arama sonucu önizlemesi ve dışa aktarma seçenekleri" width="240"></a> |
 
 ## Teknik yapı
 
-| Katman | Teknoloji ve görevi |
-| --- | --- |
-| İçerik toplama | Playwright ve BeautifulSoup ile sayfa metnini çıkarma |
-| Üretim | LangChain, Ollama ve Gemma ile özetleme ve aday üretimi |
-| API ve doğrulama | FastAPI, Pydantic ve Python kuralları ile yapılandırılmış yanıt ve aday kontrolü |
-| Arayüz | HTML, CSS ve JavaScript ile seçenekleri inceleme, önizleme ve CSV dışa aktarma |
+```mermaid
+flowchart LR
+    A["Açılış sayfası"] --> B["Metni çıkar ve temizle"]
+    B --> C["Hizmet ve fayda özeti"]
+    C --> D["Reklam metni adayları"]
+    D --> E{"Kural denetimi"}
+    E -->|"Seçenek eksikse"| D
+    E -->|"Geçerli seçenekler"| F["Seçim ve dışa aktarma"]
+```
 
-Stajdaki erken sürümlerden biri Streamlit ile içerik özeti, anahtar kelime çıkarımı ve reklam üretimini bir araya getiriyordu. Sonraki prototip, FastAPI ve LangChain ile API ve dışa aktarma akışını geliştirdi.
+- **Sayfayı işleme.** Playwright ve BeautifulSoup sayfa metnini alır. Temizleme adımı, menü ve altbilgi gibi reklamla ilgisi olmayan parçaları ve tekrar eden metinleri ayıklar.
+- **Taslak üretimi.** LangChain, temizlenmiş bilgiyi Ollama üzerinde çalışan Gemma modeline iletir. Hizmet ve fayda özeti, farklı amaçlara göre başlık ve açıklama üretimine girdi olur.
+- **Doğrulama.** Python kuralları, başlıkları 15–30 ve açıklamaları 70–90 karakter aralığında kontrol eder. Büyük harf kullanımı, tekrar ve bazı yanıltıcı vaatler de denetlenir. FastAPI, doğrulamadan geçen seçenekleri arayüze yapılandırılmış olarak döndürür.
+
+**Teknolojiler** · Python, FastAPI, Pydantic, Playwright, BeautifulSoup, LangChain, Ollama ve JavaScript.
 
 ## English summary
 
-Built a Turkish Google Ads copy pipeline that extracts landing-page content, generates headlines and descriptions through a local LLM, and generates additional candidates when too few pass rule-based validation. A web interface lets users preview, select, and export drafts to CSV.
+A Turkish Google Ads copy tool that turns landing pages into headline and description options. A rule-based validator checks the drafts before users select, preview, and export their copy.
 
 [Portföye dön](../README.md)

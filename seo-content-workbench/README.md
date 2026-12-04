@@ -1,14 +1,15 @@
 # SEO Blog İçeriği Prototipleri
 
-Editörün konu, hedef kitle ve anahtar kelime seçimlerini bir blog yazısı brief’ine dönüştüren iki staj prototipi.
+Bir blog yazısı hazırlarken editörün konu, hedef kitle, yazı dili ve anahtar kelimelerle ilgili kararlarını modele açık biçimde iletmesi gerekir. Bu işin iki aşamasını ayrı prototiplerle ele aldım. İlkinde yazım talimatı hazırlanıyor, ikincisinde yerel bir modelle taslak üretiliyor.
 
-| Prototip | Girdi ve işlev | Çıktı |
-| --- | --- | --- |
-| Blog brief API’si | FastAPI ve Pydantic ile konu, hedef kitle, ton, anahtar kelimeler, dil, uzunluk ve referans URL’lerini yapılandırır. | Modele verilecek yazım talimatı |
-| Yerel blog yazarı | Python komut satırı uygulaması, brief’ten bir istem oluşturup Ollama üzerinden yerel dil modeline iletir. | Blog yazısı taslağı |
+## Yazım talimatı hazırlayan API
 
-## Çalışma akışı
+FastAPI, editörün girdiği konu, hedef kitle, ton, dil, uzunluk, anahtar kelimeler ve notları Pydantic ile doğrular. Alanlar düzenlenir ve giriş ile alt başlık yapısını tarif eden bir yazım istemine dönüştürülür. API’nin çıktısı editörün inceleyebileceği yazım talimatıdır.
 
-Brief API’si form verisi gönderildiğinde alanları normalleştirir ve yapılandırılmış yazım talimatı döndürür. Komut satırı prototipi ayrı çalışır. Başlık, konu açıklaması ve anahtar kelimelerden bir istem oluşturup yerel modele gönderir. Böylece editör hazırlık aşamasında yazım talimatını, üretim aşamasında makale taslağını inceleyebilir.
+## Yerel taslak üreticisi
+
+Komut satırı uygulaması başlık, konu açıklaması, anahtar kelimeler, ton ve uzunluğu alır. Bu bilgilerden bir istem oluşturur ve Ollama üzerinden Gemma’ya gönderir. Terminalde hem oluşan istem hem de modelin yazdığı makale taslağı gösterilir.
+
+**Teknolojiler** · Python, FastAPI, Pydantic, Ollama ve Gemma.
 
 [Portföye dön](../README.md)

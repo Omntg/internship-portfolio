@@ -1,25 +1,29 @@
-# Staj Projeleri · Internship Portfolio
+# Staj Projeleri
 
-**Osman Talha Güzel** · 2025
+**Osman Talha Güzel · 2025**
 
-Stajım sırasında dijital pazarlama ve web içerik ekipleri için geliştirdiğim yapay zekâ uygulamaları, prototipler ve otomasyon araçları.
+Stajımda dijital pazarlama ve web içerik ekiplerinin tekrar eden işlerine odaklandım. Açılış sayfasından reklam taslağı hazırlama, sosyal medya için metin ve görsel üretme, web görsellerini toplu dönüştürme gibi işleri ele aldım. Bu portföyde her projenin hangi girdiyi kullandığını, nasıl çalıştığını ve kullanıcıya ne teslim ettiğini anlatıyorum.
 
-| Proje | Ne yapıyor? | Teknolojiler |
-| --- | --- | --- |
-| **[Google Ads Reklam Metni Üreticisi](google-ads-copy-generator/README.md)** | Web sayfalarından Türkçe reklam başlığı ve açıklama taslakları çıkarır. Metinleri kurallarla doğrular ve seçilenleri dışa aktarır. | Python, FastAPI, Playwright, LangChain, Ollama |
-| **[Çok Modlu Sosyal Medya İçerik Aracı](social-media-content-studio/README.md)** | Brief veya görselden gönderi metni, metin tarifinden görsel üretir. | Python, FastAPI, Gemma, LLaVA, SDXL |
-| [RAG Tabanlı Sosyal Medya İçerik Prototipi](social-media-rag/README.md) | Web içeriğinden ilgili bölümleri getirerek bir gönderi taslağı oluşturur, değerlendirir ve revize eder. | Python, ChromaDB, Sentence Transformers, LangChain |
-| [SEO Blog İçeriği Prototipleri](seo-content-workbench/README.md) | Bir editör brief’ini yapılandırılmış yazım talimatına dönüştürür ve yerel modelle makale taslağı üretmeyi dener. | Python, FastAPI, Pydantic, Ollama |
-| [Web İçeriği Otomasyonları](web-automation-tools/README.md) | Toplu WebP dönüşümü, eksik alternatif metinler, e-posta bağlantıları ve görsel toplama için küçük araçlar. | Python, Pillow, Selenium, JavaScript |
+## Öne çıkan projeler
 
-Bu portföy projelerin teknik yapısını ve çalışma akışlarını belgeler. Projelerin kaynak kodu ve şirket içi verileri kapalıdır.
+### [Google Ads Reklam Metni Üreticisi](google-ads-copy-generator/README.md)
 
-## Araçlar iş akışının neresinde kullanılır?
+Bir açılış sayfasını okuyup hizmeti ve faydaları Türkçe reklam başlığı ve açıklama seçeneklerine dönüştüren araç. Modelin önerileri karakter ve biçim kurallarından geçiyor. Kullanıcı seçtiği metinlerin arama sonucu önizlemesini görüyor ve reklam taslağını CSV, JSON veya TXT olarak indiriyor. Proje sayfasında ayarlardan dışa aktarmaya kadar uygulama ekranları var.
 
-- **Kampanya hazırlarken** reklam aracı, mevcut açılış sayfasını okuyup karakter ve biçim kurallarıyla denetlenen metin alternatifleri sunar. Kullanıcı seçtiği metinleri dışa aktarır.
-- **Sosyal içerik hazırlarken** çok modlu araç brief ve görselle çalışır. Kaynak metne dayanmak gerektiğinde RAG prototipi ilgili sayfa bölümlerini getirip gönderi taslağına bağlam sağlar.
-- **Blog ve web içeriğini işlerken** SEO prototipleri yazım brief’ini hazırlar. Web otomasyonları ise görselleri dönüştürür, eksik alternatif metinleri işaretler ve diğer tekrarlı görevleri yürütür.
+### [Çok Modlu Sosyal Medya İçerik Aracı](social-media-content-studio/README.md)
+
+İçerik ekibinin elindeki malzemeye göre üç farklı iş yapıyor. Bir konudan gönderi metni yazıyor, yüklenen görsel için gönderi taslağı hazırlıyor, metin tarifinden görsel üretiyor. Proje sayfasında bu yolların nasıl ayrıldığını ve uygulamanın ürettiği bir görseli gösteriyorum.
+
+## Diğer çalışmalar
+
+| Proje | Amacı ve çıktısı |
+| :--- | :--- |
+| [RAG Tabanlı Sosyal Medya Prototipi](social-media-rag/README.md) | Kullanıcının verdiği sayfalardan konuya ilişkin bölümleri bulup bunlara dayanan bir gönderi taslağı hazırlar. Taslağı değerlendirir ve revize eder. |
+| [SEO Blog İçeriği Prototipleri](seo-content-workbench/README.md) | Konu, hedef kitle ve anahtar kelimeleri yazım talimatına dönüştürür. Ayrı bir yerel prototip, editör girdilerinden blog taslağı üretir. |
+| [Web İçeriği Otomasyonları](web-automation-tools/README.md) | WebP dönüşümü, eksik alternatif metinler ve görsel toplama gibi tekrarlı işler için hazırladığım küçük araçlar. |
+
+Kaynak kodu ve şirket içi veriler kapalıdır. Proje sayfalarında paylaşılabilir ekran görüntüleri ve teknik açıklamalar bulunur.
 
 ## English overview
 
-Internship projects in applied AI and web automation. The two featured case studies cover a [rule-validated ad copy pipeline](google-ads-copy-generator/README.md#english-summary) and a [multimodal social content tool](social-media-content-studio/README.md#english-summary).
+Internship projects for digital marketing and web content workflows. The two featured projects are a [Turkish Google Ads copy generator](google-ads-copy-generator/README.md#english-summary) and a [multimodal social media content tool](social-media-content-studio/README.md#english-summary).
