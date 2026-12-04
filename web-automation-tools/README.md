@@ -9,4 +9,6 @@ Web sayfalarında tekrarlanan görsel ve içerik işlerini otomatikleştirmek i�
 | **E-posta bağlantısı maskeleme** | İletişim adresinin sayfada nasıl görüntülendiğini düzenler. | JavaScript ile mevcut ve sonradan eklenen e-posta bağlantılarını işler. Bağlantılar tıklanabilir kalır. |
 | **Instagram görsel toplama denemesi** | Gönderi görsellerini daha sonra incelemek için yerelde bir araya getirir. | Selenium ile sayfada karşılaşılan gönderi görsellerini yerel klasöre kaydeder. |
 
+Bu çalışma şirket içi bir staj projesidir. Bu nedenle kaynak kodu paylaşılmıyor.
+
 [Portföye dön](../README.md)

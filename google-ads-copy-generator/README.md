@@ -38,4 +38,6 @@ flowchart LR
 
 A Turkish Google Ads copy tool that turns landing pages into headline and description options. A rule-based validator checks the drafts before users select, preview, and export their copy.
 
+Bu çalışma şirket içi bir staj projesidir. Bu nedenle kaynak kodu paylaşılmıyor.
+
 [Portföye dön](../README.md)

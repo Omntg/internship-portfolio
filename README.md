@@ -22,7 +22,7 @@ Bir açılış sayfasını okuyup hizmeti ve faydaları Türkçe reklam başlı�
 | [SEO Blog İçeriği Prototipleri](seo-content-workbench/README.md) | Konu, hedef kitle ve anahtar kelimeleri yazım talimatına dönüştürür. Ayrı bir yerel prototip, editör girdilerinden blog taslağı üretir. |
 | [Web İçeriği Otomasyonları](web-automation-tools/README.md) | WebP dönüşümü, eksik alternatif metinler ve görsel toplama gibi tekrarlı işler için hazırladığım küçük araçlar. |
 
-Kaynak kodu ve şirket içi veriler kapalıdır. Proje sayfalarında paylaşılabilir ekran görüntüleri ve teknik açıklamalar bulunur.
+Bu projeler staj sırasında şirket içi kullanım için geliştirildi. Bu nedenle kaynak kodları ve şirket içi veriler paylaşılmıyor.
 
 ## English overview
 

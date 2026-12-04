@@ -12,4 +12,6 @@ Komut satırı uygulaması başlık, konu açıklaması, anahtar kelimeler, ton 
 
 **Teknolojiler** · Python, FastAPI, Pydantic, Ollama ve Gemma.
 
+Bu çalışma şirket içi bir staj projesidir. Bu nedenle kaynak kodu paylaşılmıyor.
+
 [Portföye dön](../README.md)

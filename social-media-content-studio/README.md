@@ -34,4 +34,6 @@ flowchart LR
 
 A content tool with three workflows: drafting posts from a brief, turning an uploaded image into a post, and generating an image from a text description. It uses FastAPI, Gemma and LLaVA on Ollama, and SDXL for image generation.
 
+Bu çalışma şirket içi bir staj projesidir. Bu nedenle kaynak kodu paylaşılmıyor.
+
 [Portföye dön](../README.md)

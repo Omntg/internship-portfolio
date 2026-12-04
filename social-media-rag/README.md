@@ -24,4 +24,6 @@ flowchart LR
 
 **Teknolojiler** · Python, Playwright, Sentence Transformers, ChromaDB, LangChain ve Ollama.
 
+Bu çalışma şirket içi bir staj projesidir. Bu nedenle kaynak kodu paylaşılmıyor.
+
 [Portföye dön](../README.md)
