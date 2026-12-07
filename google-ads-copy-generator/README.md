@@ -10,11 +10,13 @@ Bir reklam metni hazırlarken önce açılış sayfasını okuyup hizmeti, müş
 
 ## Ekran görüntüleri
 
-Uygulama ekranları deneme verileriyle çekildi. Görseller tam boy açılabilir.
+### Reklam sonucu ve önizleme
 
-| Reklam ayarları | Başlık seçimi | Önizleme ve dışa aktarma |
-| --- | --- | --- |
-| <a href="screenshots/reklam-ayarlari.jpg"><img src="screenshots/reklam-ayarlari.jpg" alt="Adres, ton, hedef kitle ve seçenek sayısı için reklam ayarları" width="240"></a> | <a href="screenshots/baslik-secimi.jpg"><img src="screenshots/baslik-secimi.jpg" alt="Üretilen başlıkların karşılaştırıldığı seçim ekranı" width="240"></a> | <a href="screenshots/reklam-onizleme.jpg"><img src="screenshots/reklam-onizleme.jpg" alt="Tamamlanan reklam, arama sonucu önizlemesi ve dışa aktarma seçenekleri" width="240"></a> |
+Solda seçilen metinler ve dışa aktarma seçenekleri, sağda reklamın arama sonucu önizlemesi yer alıyor. Görüntü deneme verileriyle alındı.
+
+[![Reklam aracının alt bölümü. Solda seçilen başlıklar, açıklama ve dışa aktarma düğmeleri, sağda arama sonucu önizlemesi.](screenshots/reklam-onizleme.jpg)](screenshots/reklam-onizleme.jpg)
+
+[Reklam ayarları](screenshots/reklam-ayarlari.jpg) · [Başlık seçimi](screenshots/baslik-secimi.jpg)
 
 ## Teknik yapı
 
