@@ -4,6 +4,8 @@
 
 Stajımda dijital pazarlama ve web içerik ekiplerinin tekrar eden işlerine odaklandım. Açılış sayfasından reklam taslağı hazırlama, sosyal medya için metin ve görsel üretme, web görsellerini toplu dönüştürme gibi işleri ele aldım. Bu portföyde her projenin hangi girdiyi kullandığını, nasıl çalıştığını ve kullanıcıya ne teslim ettiğini anlatıyorum.
 
+Bu projeler staj sırasında şirket içi kullanım için geliştirildi. Bu nedenle kaynak kodları ve şirket içi veriler paylaşılmıyor.
+
 ## Öne çıkan projeler
 
 ### [Google Ads Reklam Metni Üreticisi](google-ads-copy-generator/README.md)
@@ -21,8 +23,6 @@ Bir açılış sayfasını okuyup hizmeti ve faydaları Türkçe reklam başlı�
 | [RAG Tabanlı Sosyal Medya Prototipi](social-media-rag/README.md) | Kullanıcının verdiği sayfalardan konuya ilişkin bölümleri bulup bunlara dayanan bir gönderi taslağı hazırlar. Taslağı değerlendirir ve revize eder. |
 | [SEO Blog İçeriği Prototipleri](seo-content-workbench/README.md) | Konu, hedef kitle ve anahtar kelimeleri yazım talimatına dönüştürür. Ayrı bir yerel prototip, editör girdilerinden blog taslağı üretir. |
 | [Web İçeriği Otomasyonları](web-automation-tools/README.md) | WebP dönüşümü, eksik alternatif metinler ve görsel toplama gibi tekrarlı işler için hazırladığım küçük araçlar. |
-
-Bu projeler staj sırasında şirket içi kullanım için geliştirildi. Bu nedenle kaynak kodları ve şirket içi veriler paylaşılmıyor.
 
 ## English overview
 
