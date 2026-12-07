@@ -12,11 +12,14 @@ Bir reklam metni hazırlarken önce açılış sayfasını okuyup hizmeti, müş
 
 ### Reklam sonucu ve önizleme
 
-Solda seçilen metinler ve dışa aktarma seçenekleri, sağda reklamın arama sonucu önizlemesi yer alıyor. Görüntü deneme verileriyle alındı.
+Solda deneme verileriyle seçilen üç başlık ve açıklama, sağda bunların arama sonucu önizlemesi yer alıyor.
 
-[![Reklam aracının alt bölümü. Solda seçilen başlıklar, açıklama ve dışa aktarma düğmeleri, sağda arama sonucu önizlemesi.](screenshots/reklam-onizleme.jpg)](screenshots/reklam-onizleme.jpg)
+[![Solda seçilen reklam başlıkları ve açıklama, sağda arama sonucu önizlemesi](screenshots/reklam-onizleme.png)](screenshots/reklam-onizleme.png)
 
-[Reklam ayarları](screenshots/reklam-ayarlari.jpg) · [Başlık seçimi](screenshots/baslik-secimi.jpg)
+- Reklam ayarları · [Açık tema](screenshots/reklam-ayarlari-acik.png) · [Koyu tema](screenshots/reklam-ayarlari-koyu.png)
+- [Başlık seçimi](screenshots/baslik-secimi.jpg)
+- [Kullanıcı rehberi](screenshots/kullanici-rehberi.png)
+- [Site altbilgisi](screenshots/site-altbilgisi.png)
 
 ## Teknik yapı
 
